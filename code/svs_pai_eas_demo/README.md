@@ -45,3 +45,23 @@
 ```powershell
 python -m pytest code/svs_pai_eas_demo/tests
 ```
+
+## 换电脑测试清单
+
+1. 克隆仓库并进入目录
+2. 执行：
+   `python -m pip install -r code/svs_pai_eas_demo/requirements.txt`
+3. 执行：
+   `Copy-Item code/svs_pai_eas_demo/config.example.json code/svs_pai_eas_demo/config.json`
+4. 填写 `config.json` 中真实的 `PAI-EAS` 配置
+5. 执行：
+   `python -m pytest code/svs_pai_eas_demo/tests`
+6. 执行：
+   `python code/svs_pai_eas_demo/app.py`
+7. 在界面中选择本机 `SVS` 文件并开始处理
+
+预期结果：
+
+- 自动化测试通过
+- 界面能显示摘要
+- 界面能显示并切换结果图

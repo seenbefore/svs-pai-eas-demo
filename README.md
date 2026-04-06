@@ -41,6 +41,31 @@ svs-pai-eas-demo/
 python -m pytest code/svs_pai_eas_demo/tests
 ```
 
+## 换电脑测试清单
+
+1. 克隆仓库：
+  `git clone https://github.com/seenbefore/svs-pai-eas-demo.git`
+2. 进入目录：
+  `cd svs-pai-eas-demo`
+3. 安装依赖：
+  `python -m pip install -r code/svs_pai_eas_demo/requirements.txt`
+4. 复制配置模板：
+  `Copy-Item code/svs_pai_eas_demo/config.example.json code/svs_pai_eas_demo/config.json`
+5. 编辑 `code/svs_pai_eas_demo/config.json`，填入真实的 `eas_endpoint` 和 `eas_token`
+6. 先跑测试：
+  `python -m pytest code/svs_pai_eas_demo/tests`
+7. 启动界面：
+  `python code/svs_pai_eas_demo/app.py`
+8. 在界面中选择本机 `SVS` 文件并点击 `开始处理`
+
+预期成功标准：
+
+- 测试结果为 `22 passed`
+- 界面能正常打开
+- 处理完成后能看到摘要
+- 可在下拉框中切换 patch
+- 可在界面内看到结果图预览
+
 ## 上传 GitHub 前注意
 
 - 不要提交 `code/svs_pai_eas_demo/config.json`
