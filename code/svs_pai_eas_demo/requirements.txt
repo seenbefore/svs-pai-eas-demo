@@ -1,0 +1,7 @@
+openslide-python
+openslide-bin
+pillow
+opencv-python
+numpy
+requests
+pytest

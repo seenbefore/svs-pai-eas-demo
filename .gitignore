@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Test cache
+.pytest_cache/
+**/.pytest_cache/
+
+# Local config with secrets
+code/svs_pai_eas_demo/config.json
+
+# Local outputs
+code/svs_pai_eas_demo/output/patches/
+code/svs_pai_eas_demo/output/rendered/
+code/svs_pai_eas_demo/output/*.jpg
+code/svs_pai_eas_demo/output/*.jpeg
+code/svs_pai_eas_demo/output/*.png
+code/svs_pai_eas_demo/output/*.webp
+
+# Large local data
+*.svs
+*.tif
+*.tiff
+
+# OS / editor
+.DS_Store
+Thumbs.db

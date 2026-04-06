@@ -1,0 +1,31 @@
+{
+  "eas_endpoint": "https://your-eas-endpoint",
+  "eas_token": "replace-me",
+  "eas_authorization_prefix": "",
+  "eas_request_path": "/gradio_api/call/predict",
+  "eas_request_format": "gradio_sse",
+  "eas_request_field": "image_base64",
+  "eas_request_extra_body": {
+    "confidence_threshold": 0.25,
+    "image_height": 640,
+    "image_width": 640,
+    "fn_index": 0,
+    "trigger_id": 15
+  },
+  "eas_response_boxes_path": "summary",
+  "eas_box_field_map": {
+    "label": "name",
+    "confidence": "confidence",
+    "x1": "box.x1",
+    "y1": "box.y1",
+    "x2": "box.x2",
+    "y2": "box.y2"
+  },
+  "eas_content_type": "application/json",
+  "request_timeout_seconds": 60,
+  "patch_size": 512,
+  "max_patches": 12,
+  "thumbnail_size": 2000,
+  "white_threshold": 0.6,
+  "white_pixel_threshold": 220
+}
